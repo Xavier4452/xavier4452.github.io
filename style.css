@@ -1616,7 +1616,7 @@ button {
             rgba(9, 9, 9, 0.35) 70%,
             rgba(9, 9, 9, 0.12) 100%
         ),
-        url("./images/dx-banner-limpo-1.jpg");
+        url("./dx-banner-limpo-1.jpg");
 }
 
 .banner-slide:nth-of-type(2) {
@@ -1628,7 +1628,7 @@ button {
             rgba(9, 9, 9, 0.35) 70%,
             rgba(9, 9, 9, 0.12) 100%
         ),
-        url("./images/dx-banner-limpo-2.jpg");
+        url("./dx-banner-limpo-2.jpg");
 }
 
 .banner-slide:nth-of-type(3) {
@@ -1640,7 +1640,7 @@ button {
             rgba(9, 9, 9, 0.35) 70%,
             rgba(9, 9, 9, 0.12) 100%
         ),
-        url("./images/dx-banner-limpo-3.jpg");
+        url("./dx-banner-limpo-3.jpg");
 }
 
 .banner-slide {
