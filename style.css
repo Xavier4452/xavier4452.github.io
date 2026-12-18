@@ -2299,3 +2299,50 @@ body > *:not(#dx-particles) {
     font-size: 11px;
 }
 
+/* CORREÇÃO DO MENU MOBILE DX */
+
+@media (max-width: 768px) {
+
+    .header {
+        position: relative;
+        z-index: 9999;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: relative;
+        z-index: 10001;
+    }
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 20px;
+        background: #090909;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        z-index: 10000;
+        border-top: 1px solid #C8102E;
+    }
+
+    .header nav.active {
+        display: flex;
+    }
+
+    .header nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .header-btn {
+        display: none;
+    }
+}
+
